@@ -5,6 +5,18 @@ app_description = "link store"
 app_email = "krushit.dholariya@bankaiinformatics.co.in"
 app_license = "mit"
 
+
+website_path_resolver = "linklite.utils.path_resolver"
+
+fixtures = [
+    {
+        "dt":"Blacklisted Slug",
+        "filters":{
+            "name":("in",("apps","app"))
+        }
+    }
+]
+
 # Apps
 # ------------------
 
@@ -242,3 +254,5 @@ app_license = "mit"
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 
+
+website_route_rules = [{'from_route': '/linklite-frontend/<path:app_path>', 'to_route': 'linklite-frontend'},]
